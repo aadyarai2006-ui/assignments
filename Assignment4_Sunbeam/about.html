@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sunbeam Institute of Information Technology">
+<title>About Us | Sunbeam Institute</title><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="topbar"><div class="container"><span>✉ siit@sunbeaminfo.com</span><span>☎ +91 82828 29806 &nbsp; | &nbsp; Pune, Maharashtra</span></div></div>
+<header><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">S</span><span> SUNBEAM <small>INSTITUTE OF INFORMATION TECHNOLOGY</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="index.html" data-page="index.html">Home</a><a href="about.html" data-page="about.html">About Us</a><a href="courses.html" data-page="courses.html">Courses</a><a href="admission.html" data-page="admission.html">Admission</a><a href="contact.html" data-page="contact.html">Contact</a><a href="login.html" data-page="login.html">Login</a><a class="nav-cta" href="registration.html" data-page="registration.html">Register</a>
+</nav></div></header>
+
+<main><section class="page-banner"><div class="container"><div class="breadcrumb">Home / About Us</div><h1>About Sunbeam Institute</h1><p>Empowering learners with professional IT education and practical technology skills.</p></div></section>
+<section class="section"><div class="container split"><div><span class="kicker">Who we are</span><h2>Bridging learning and industry needs</h2><p class="muted">Sunbeam Institute of Information Technology is a professional IT training institute focused on helping learners develop skills for the technology sector. Its programmes combine conceptual learning with practical exposure.</p><p class="muted" style="margin-top:14px">The institute is associated with C-DAC training programmes and offers learning opportunities in areas such as advanced computing, mobile computing, embedded systems and data analytics.</p></div><div class="feature-panel"><span class="kicker">Our approach</span><div class="big">Skills<br>for the<br>real world.</div><div class="mini-grid"><div>Expert guidance</div><div>Practical labs</div><div>Career support</div><div>Project learning</div></div></div></div></section>
+<section class="section section-soft"><div class="container"><div class="section-head"><span class="kicker">Our purpose</span><h2>Vision and Mission</h2></div><div class="cards"><article class="card"><div class="card-icon">◎</div><h3>Our Vision</h3><p>To be a trusted institute for professional IT education, known for learning quality, industry relevance and student development.</p></article><article class="card"><div class="card-icon">✦</div><h3>Our Mission</h3><p>To provide quality technology education that empowers learners to build successful careers in the IT sector.</p></article><article class="card"><div class="card-icon">♧</div><h3>Our Values</h3><p>We value continuous learning, practical knowledge, discipline, innovation and a student-focused approach.</p></article></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><span class="kicker">Learning environment</span><h2>Facilities that support learning</h2></div><div class="cards"><article class="card"><h3>Computer Labs</h3><p>Hands-on practice in a technology-enabled learning environment.</p></article><article class="card"><h3>Experienced Faculty</h3><p>Guidance to understand concepts and apply them to practical problems.</p></article><article class="card"><h3>Career Assistance</h3><p>Support to prepare learners for professional opportunities.</p></article></div></div></section></main>
+
+<footer><div class="container"><div class="footer-grid">
+<div><h3>Sunbeam Institute</h3><p>Building technology skills through professional training, practical learning and industry-oriented education.</p></div>
+<div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="courses.html">Courses</a><a href="admission.html">Admission</a></div>
+<div><h4>Contact</h4><p>Sunbeam IT Park, Phase 2, Rajiv Gandhi Infotech Park, Hinjawadi, Pune, Maharashtra 411057</p><p style="margin-top:8px">+91 82828 29806<br>siit@sunbeaminfo.com</p></div>
+</div><div class="copyright">© 2026 Sunbeam Institute of Information Technology. Student HTML & CSS assignment demo.</div></div></footer>
+<script>
+const currentPage = location.pathname.split('/').pop() || 'index.html';
+document.querySelectorAll('nav a[data-page]').forEach(link => {
+  if (link.dataset.page === currentPage) link.classList.add('active');
+});
+</script>
+</body></html>

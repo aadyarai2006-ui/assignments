@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sunbeam Institute of Information Technology">
+<title>Home | Sunbeam Institute</title><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="topbar"><div class="container"><span>✉ siit@sunbeaminfo.com</span><span>☎ +91 82828 29806 &nbsp; | &nbsp; Pune, Maharashtra</span></div></div>
+<header><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">S</span><span> SUNBEAM <small>INSTITUTE OF INFORMATION TECHNOLOGY</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="index.html" data-page="index.html">Home</a><a href="about.html" data-page="about.html">About Us</a><a href="courses.html" data-page="courses.html">Courses</a><a href="admission.html" data-page="admission.html">Admission</a><a href="contact.html" data-page="contact.html">Contact</a><a href="login.html" data-page="login.html">Login</a><a class="nav-cta" href="registration.html" data-page="registration.html">Register</a>
+</nav></div></header>
+
+<main>
+<section class="hero"><div class="container hero-grid"><div>
+<span class="eyebrow">Learn today · Lead tomorrow</span>
+<h1>Build your future in <span>technology.</span></h1>
+<p>Learn in-demand technology skills with practical training, expert guidance and career-focused programmes at Sunbeam Institute of Information Technology.</p>
+<div class="actions"><a class="btn btn-primary" href="courses.html">Explore Courses →</a><a class="btn btn-outline" href="about.html">Discover Sunbeam</a></div>
+</div><div class="hero-art"><div class="art-window"><div class="art-top"><i></i><i></i><i></i></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div><div class="code-line"></div><div class="art-bottom"><div class="art-card"></div><div class="art-card"></div><div class="art-card"></div></div></div></div></div></section>
+<section class="stats"><div class="container stats-grid"><div class="stat"><strong>25+</strong><span>Years of experience</span></div><div class="stat"><strong>50K+</strong><span>Students trained</span></div><div class="stat"><strong>180+</strong><span>Recruiting partners</span></div><div class="stat"><strong>5+</strong><span>Programme areas</span></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><span class="kicker">What we offer</span><h2>Learn skills that move your career forward</h2><p>Explore professional learning paths designed to connect classroom concepts with practical technology skills.</p></div><div class="cards">
+<article class="card"><div class="card-icon">⌨</div><h3>Advanced Computing</h3><p>Build strong foundations in programming, software development and modern application technologies.</p><a class="text-link" href="courses.html">Explore programmes →</a></article>
+<article class="card"><div class="card-icon">▦</div><h3>Data & Analytics</h3><p>Understand data processing, analytics and tools used to transform information into insights.</p><a class="text-link" href="courses.html">Explore programmes →</a></article>
+<article class="card"><div class="card-icon">◈</div><h3>Embedded Systems</h3><p>Explore hardware-software integration, embedded development and connected technologies.</p><a class="text-link" href="courses.html">Explore programmes →</a></article>
+</div></div></section>
+<section class="section section-soft"><div class="container split"><div><span class="kicker">Why Sunbeam</span><h2>Practical learning for a changing IT industry</h2><p class="muted">Our learning approach focuses on technical understanding, hands-on practice and professional readiness.</p><ul class="check-list"><li>Industry-oriented course content</li><li>Practical sessions and lab-based learning</li><li>Guidance from experienced faculty</li><li>Career and placement assistance</li></ul><a class="btn btn-primary" href="about.html" style="margin-top:18px">Know More</a></div><div class="feature-panel"><div><span class="kicker">Your next step starts here</span><div class="big">Learn.<br>Build.<br>Grow.</div></div><div class="mini-grid"><div>01 &nbsp; Learn concepts</div><div>02 &nbsp; Practice skills</div><div>03 &nbsp; Build projects</div><div>04 &nbsp; Prepare for work</div></div></div></div></section>
+<section class="section"><div class="container section-head"><span class="kicker">Start your journey</span><h2>Ready to take the next step?</h2><p>Explore the programmes and contact the institute for course and admission details.</p><div class="actions" style="justify-content:center"><a class="btn btn-primary" href="admission.html">Admission Enquiry</a><a class="btn" style="background:#e8f5ff;color:#1769aa" href="contact.html">Contact Us</a></div></div></section>
+</main>
+<footer><div class="container"><div class="footer-grid">
+<div><h3>Sunbeam Institute</h3><p>Building technology skills through professional training, practical learning and industry-oriented education.</p></div>
+<div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="courses.html">Courses</a><a href="admission.html">Admission</a></div>
+<div><h4>Contact</h4><p>Sunbeam IT Park, Phase 2, Rajiv Gandhi Infotech Park, Hinjawadi, Pune, Maharashtra 411057</p><p style="margin-top:8px">+91 82828 29806<br>siit@sunbeaminfo.com</p></div>
+</div><div class="copyright">© 2026 Sunbeam Institute of Information Technology. Student HTML & CSS assignment demo.</div></div></footer>
+<script>
+const currentPage = location.pathname.split('/').pop() || 'index.html';
+document.querySelectorAll('nav a[data-page]').forEach(link => {
+  if (link.dataset.page === currentPage) link.classList.add('active');
+});
+</script>
+</body></html>
